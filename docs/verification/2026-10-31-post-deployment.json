@@ -1,0 +1,312 @@
+{
+  "checked_at_utc": "2026-10-31T13:46:07.241194+00:00",
+  "scope": "Read-only public HTTP verification; no form submission or provider account access.",
+  "owner_report": "Deployment and Google/Bing setup reported complete. Exact console configuration and indexing not independently inspected.",
+  "checks": [
+    {
+      "check": "/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/about/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/about/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/contact/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/contact/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/privacy/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/privacy/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/projects/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/projects/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/services/website-development/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/services/website-development/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/services/custom-business-software/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/services/custom-business-software/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "/services/business-automation-integrations/ canonical/indexable",
+      "pass": true
+    },
+    {
+      "check": "/services/business-automation-integrations/ raster favicon references",
+      "pass": true
+    },
+    {
+      "check": "robots AI policy and production sitemap",
+      "pass": true
+    },
+    {
+      "check": "sitemap exact eight canonical pages",
+      "pass": true
+    },
+    {
+      "check": "contact production form context",
+      "pass": true
+    },
+    {
+      "check": "homepage Link discovery",
+      "pass": true
+    },
+    {
+      "check": "homepage HTTP content policy",
+      "pass": true
+    },
+    {
+      "check": "LLM guide with Markdown discovery",
+      "pass": true
+    },
+    {
+      "check": "Markdown mirror live and noindex",
+      "pass": true
+    },
+    {
+      "check": "raster favicon and organization logo live",
+      "pass": true
+    },
+    {
+      "check": "missing page real 404 and noindex",
+      "pass": true
+    },
+    {
+      "check": "homepage HTML not immutable",
+      "pass": true
+    },
+    {
+      "check": "https://www.ternloom.com/contact/?check=final redirect/cache behavior",
+      "pass": true
+    },
+    {
+      "check": "http://ternloom.com/contact/?check=final redirect/cache behavior",
+      "pass": true
+    },
+    {
+      "check": "https://ternloom.com/_astro/SiteLayout.BfSyBjXN.css redirect/cache behavior",
+      "pass": true
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://ternloom.com/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "link": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </_agent-markdown/index.md>; rel=\"alternate\"; type=\"text/markdown\"",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/about/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/contact/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/privacy/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/projects/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/services/website-development/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/services/custom-business-software/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/services/business-automation-integrations/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/robots.txt",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/sitemap.xml",
+      "status": 200,
+      "headers": {
+        "content-type": "application/xml",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/llms.txt",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/_agent-markdown/index.md",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown",
+        "x-robots-tag": "noindex",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/favicon.ico",
+      "status": 200,
+      "headers": {
+        "content-type": "image/vnd.microsoft.icon",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/favicon-96x96.png",
+      "status": 200,
+      "headers": {
+        "content-type": "image/png",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/brand/ternloom-logo.svg",
+      "status": 200,
+      "headers": {
+        "content-type": "image/svg+xml",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://ternloom.com/__ternloom-final-check-missing/",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "url": "https://www.ternloom.com/contact/?check=final",
+      "status": 301,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "location": "https://ternloom.com/contact/?check=final"
+      }
+    },
+    {
+      "url": "http://ternloom.com/contact/?check=final",
+      "status": 301,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "location": "https://ternloom.com/contact/?check=final"
+      }
+    },
+    {
+      "url": "https://ternloom.com/_astro/SiteLayout.BfSyBjXN.css",
+      "status": 200,
+      "headers": {
+        "content-type": "text/css",
+        "cache-control": "public, max-age=31536000, immutable",
+        "content-signal": "ai-train=no, search=yes, ai-input=yes"
+      }
+    }
+  ]
+}
