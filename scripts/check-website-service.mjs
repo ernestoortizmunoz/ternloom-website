@@ -30,7 +30,7 @@ assert.match(text, /Bonita Nights then confirms availability and the reservation
 assert.match(text, /Square-hosted checkout to make a purchase/);
 assert.match(text, /Provider fees, domains, email/);
 assert.match(text, /Can you work with an existing website\?/);
-assert.match(text, /We start by reviewing what is working/);
+assert.match(text, /where old links should redirect if page addresses change/);
 assert.match(html, /href="\/contact\/"/);
 assert.doesNotMatch(text, /\b(?:guaranteed rankings|free hosting|24\/7 support|increased conversions by|saved \d+|delivered in \d+)\b/i);
 assert.doesNotMatch(html, /mailto:|<form\b|<script\b(?![^>]*type="application\/ld\+json")/i);

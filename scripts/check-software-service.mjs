@@ -27,6 +27,7 @@ assert.match(text, /examples of possible tools, not a list of completed client p
 assert.match(text, /Should we use an existing product or build custom software\?/);
 assert.match(text, /We first consider whether an existing tool/);
 assert.match(text, /Can we start with one part of the workflow\?/);
+assert.match(text, /a first version could fill in a draft quote using your pricing rules/);
 assert.match(html, /href="\/contact\/"/);
 assert.doesNotMatch(html, /mailto:|<form\b|<script\b(?![^>]*type="application\/ld\+json")/i);
 console.log('Software service checks passed: route, metadata, static narrative, example boundaries and own-product development evidence.');

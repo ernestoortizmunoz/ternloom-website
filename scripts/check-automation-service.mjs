@@ -26,6 +26,7 @@ for (const id of ['service-fit', 'service-deliverables', 'service-boundaries', '
 assert.match(text, /Potential deliverables/);
 assert.match(text, /A project could include:/);
 assert.match(text, /possible workflows, not claims of completed automation projects/);
+assert.match(text, /Can I schedule an automation to run overnight\? A scheduled workflow could prepare a report for the morning or sync records after closing, depending on what your tools support\./);
 assert.match(text, /What happens if a connection fails\?/);
 assert.match(text, /manual fallback/);
 assert.match(html, /href="\/contact\/"/);

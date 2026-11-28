@@ -22,9 +22,9 @@ export const services: ServiceDefinition[] = [
     summary: 'A clear, practical website that explains what your business offers and gives customers a straightforward way to take the next step.',
     seo: {
       title: 'Website Development in Ottawa — Ternloom',
-      description: 'Website development and redesigns for small businesses in Ottawa and across Canada. Explore service pages, product catalogues and clear enquiry journeys.',
+      description: 'Website development and redesigns for small businesses in Ottawa and across Canada. Help customers ask for a quote, browse products or request a booking.',
     },
-    lead: 'A clear, practical website that explains what your business offers and gives customers a straightforward way to take the next step.',
+    lead: 'We build and redesign small-business websites. Tell us what customers should be able to do on yours, from requesting a quote to browsing a catalogue.',
     evidenceIntro: 'Bonita Nights brings rental themes and customer information together with a booking-request flow. Wood Dust Creations combines a product catalogue, Square checkout links, custom-order enquiries, a blog and a portfolio.',
     questionsHeading: 'Website project questions',
     problems: [
@@ -49,7 +49,7 @@ export const services: ServiceDefinition[] = [
     questions: [
       {
         question: 'Can you work with an existing website?',
-        answer: 'Yes. We start by reviewing what is working, what customers need and how the current site is maintained. That helps determine whether focused changes or a rebuild make sense, and which content and connections need to be carried across.',
+        answer: 'Yes. We review the pages and tools your customers already use, then decide with you whether a few changes or a rebuild make sense. For a rebuild, we plan which content and forms to keep, and where old links should redirect if page addresses change.',
       },
       {
         question: 'What should I have ready before we start?',
@@ -73,7 +73,7 @@ export const services: ServiceDefinition[] = [
     summary: "Software built around a business's own workflows.",
     seo: {
       title: 'Custom Software Development in Ottawa — Ternloom',
-      description: 'Custom business software for small businesses in Ottawa and across Canada. Explore internal tools, portals, dashboards and quoting workflows.',
+      description: 'Custom software development for small businesses in Ottawa and across Canada. We build tools for tracking jobs, preparing quotes and sharing updates with customers.',
     },
     lead: 'When spreadsheets or off-the-shelf tools no longer fit the work, custom software can give staff or customers a clearer way to complete a task. We start with one business workflow and agree what a useful first version should do.',
     evidenceIntro: 'Turnory is Ternloom’s own Windows sim-racing telemetry application, currently in development. Its public website explains the product and offers launch notifications; this is an own-product example, not a completed client software project.',
@@ -105,7 +105,7 @@ export const services: ServiceDefinition[] = [
       },
       {
         question: 'Can we start with one part of the workflow?',
-        answer: 'Yes. A useful first version can focus on one process, a defined group of users and a small set of tasks. We agree what success looks like and review that version before deciding whether to extend it.',
+        answer: 'Yes. If quoting is the slow step, a first version could fill in a draft quote using your pricing rules and give staff a chance to check it before sending. We agree on one workflow, then test it together on a few typical jobs before deciding what to add.',
       },
       {
         question: 'Can existing spreadsheets and systems be part of the project?',
@@ -157,6 +157,10 @@ export const services: ServiceDefinition[] = [
       {
         question: 'Does every step need to be automated?',
         answer: 'No. Approvals, exceptions and decisions that need judgement can stay with a person. We define where automation stops, who reviews the result and how the next step is confirmed.',
+      },
+      {
+        question: 'Can I schedule an automation to run overnight?',
+        answer: 'A scheduled workflow could prepare a report for the morning or sync records after closing, depending on what your tools support. Before setup, we check when the source data is ready and how to avoid duplicate records if the workflow runs twice.',
       },
       {
         question: 'What happens if a connection fails?',
